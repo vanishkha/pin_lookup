@@ -1,0 +1,21 @@
+Question                                                      Exact    Semantic  Hybrid  
+-----------------------------------------------------------------------------------------
+What is pin 3?                                                PASS     PASS      PASS    
+What is pin 7?                                                PASS     FAIL      PASS    
+What does pin number 6 do?                                    PASS     FAIL      PASS    
+Tell me about pin 5                                           PASS     FAIL      PASS    
+Which pin is GND?                                             PASS     PASS      PASS    
+Which pin is VCC?                                             PASS     PASS      PASS    
+Where is OUT2?                                                PASS     PASS      PASS    
+Where do I connect the positive power supply?                 FAIL     PASS      PASS    
+Which pin is the ground?                                      FAIL     PASS      PASS    
+Which pin is the output of the first amplifier?               FAIL     PASS      PASS    
+Which pin is the non-inverting input of the second op-amp?    FAIL     FAIL      FAIL    
+Tell me about the 6th pin                                     PASS     FAIL      PASS    
+
+Accuracy by category
+Category    Exact    Semantic  Hybrid  
+numeric     4/4      1/4       4/4     
+name        3/3      3/3       3/3     
+paraphrase  1/5      3/5       4/5     
+OVERALL     8/12     7/12      11/12    

@@ -1,0 +1,14 @@
+{
+  "component": "LM358",
+  "package": "8-pin DIP/SOIC",
+  "pins": [
+    {"number": 1, "name": "OUT1", "description": "Output of op-amp 1, the first amplifier"},
+    {"number": 2, "name": "IN1-", "description": "Inverting (negative, minus) input of op-amp 1, the first amplifier"},
+    {"number": 3, "name": "IN1+", "description": "Non-inverting (positive, plus) input of op-amp 1, the first amplifier"},
+    {"number": 4, "name": "GND",  "description": "Ground, 0 V, or negative power supply (V-)"},
+    {"number": 5, "name": "IN2+", "description": "Non-inverting (positive, plus) input of op-amp 2, the second amplifier"},
+    {"number": 6, "name": "IN2-", "description": "Inverting (negative, minus) input of op-amp 2, the second amplifier"},
+    {"number": 7, "name": "OUT2", "description": "Output of op-amp 2, the second amplifier"},
+    {"number": 8, "name": "VCC",  "description": "Positive power supply voltage (V+), where you connect the supply"}
+  ]
+}
